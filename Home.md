@@ -1,8 +1,6 @@
 # PTA Platform Wiki
 
-## Back-end API
-
-### Endpoints
+## Back-end API Endpoints
 All API endpoints are prefixed by `/api`, so if you want to request a PTA with ID 0, use `/api/pta/0`.
 
 Endpoint | Method | Input (if applicable) | Description
