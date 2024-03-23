@@ -5,6 +5,8 @@ All API endpoints are prefixed by `/api`, so if you want to request a PTA with I
 
 Endpoint | Method | Input (if applicable) | Description
 ---|---|---|---
+`/auth/signup` | `POST` | A `User` | Creates a new `User` and returns it
+`/auth/login` | `POST` | A `User` (only abbreviation and password are read) | Logs in with the specified abbreviation and password and sets a cookie if successful
 `/pta/{id}` | `GET` | | Returns the PTA with the corresponding ID
 `/pta/{id}` | `DELETE` | | Deletes the PTA with the corresponding ID
 `/pta/{id}` | `PUT` | PTA | Replaces the PTA with the corresponding ID
